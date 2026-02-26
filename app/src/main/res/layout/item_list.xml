@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_margin="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#659C74">
+        <TextView
+            android:id="@+id/item"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginEnd="10dp"
+            android:layout_marginStart="10dp"
+            android:paddingStart="10dp"
+            android:background="#D9D9D9"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:text="test"
+            android:gravity="center_vertical"/>
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="70dp"
+            android:layout_height="50dp"
+            android:backgroundTint="#357348"
+            android:layout_weight="0.5"
+            android:text="Retirer"
+            android:layout_marginEnd="10dp"
+            android:layout_gravity="center_vertical"/>
+    </LinearLayout>
+</LinearLayout>
